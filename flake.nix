@@ -19,6 +19,7 @@
         paths = with pkgs; [
           coreutils-prefixed
           curl
+          gh
           git
           gnumake
           htop
