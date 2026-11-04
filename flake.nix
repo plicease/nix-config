@@ -25,6 +25,7 @@
           htop
           ncdu
           ncftp
+          qemu
           ripgrep
           unzip
           xz
