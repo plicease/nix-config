@@ -13,6 +13,7 @@ echo 'experimental-features = nix-command flakes' > ~/.config/nix/nix.conf
 logout/in, and then:
 
 ```sh
+source /nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh
 git clone git@github.com:plicease/nix-config.git ~/dev/nix-config
 cd ~/dev/nix-config
 nix profile add '.#default'
@@ -23,6 +24,7 @@ nix profile add '.#default'
 create new config:
 
 ```sh
+source /nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh
 nix flake update
 git add flake.lock
 git commit -m "Update nixpkgs"
@@ -32,6 +34,7 @@ git push
 deploy:
 
 ```sh
+source /nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh
 cd ~/dev/nix-config
 git pull
 nix profile add --refresh '.#default'

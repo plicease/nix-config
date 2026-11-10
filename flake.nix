@@ -22,6 +22,7 @@
           gh
           git
           gnumake
+          golangci-lint
           htop
           ncdu
           ncftp
