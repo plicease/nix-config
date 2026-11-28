@@ -19,11 +19,13 @@
         paths = with pkgs; [
           coreutils-prefixed
           curl
+          dosfstools
           gh
           git
           gnumake
           golangci-lint
           htop
+          mtools
           ncdu
           ncftp
           qemu
