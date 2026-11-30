@@ -25,6 +25,7 @@
           gnumake
           golangci-lint
           htop
+          just
           mtools
           ncdu
           ncftp
