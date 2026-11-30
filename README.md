@@ -21,7 +21,19 @@ nix profile add '.#default'
 
 ## updates
 
-create new config:
+add a new package: add it to the `paths` list in `flake.nix` (keep the list
+alphabetical; use `(custom "name")` for packages defined in `packages/`), then
+commit and push:
+
+```sh
+git add flake.nix
+git commit -m "add <package>"
+git push
+```
+
+then deploy (below).
+
+update nixpkgs:
 
 ```sh
 source /nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh

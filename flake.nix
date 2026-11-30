@@ -28,6 +28,7 @@
           mtools
           ncdu
           ncftp
+          pwgen
           qemu
           ripgrep
           unzip
