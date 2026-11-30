@@ -37,6 +37,9 @@ deploy:
 source /nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh
 cd ~/dev/nix-config
 git pull
-nix profile add --refresh '.#default'
+nix profile upgrade nix-config --refresh
 ```
+
+(`nix profile add` is only needed on the first install; if `nix-config` is
+already in the profile it just warns `'nix-config' is already added`.)
 
