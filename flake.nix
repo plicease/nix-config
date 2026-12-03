@@ -38,6 +38,7 @@
 
           (custom "findutils-prefixed")
           (custom "grep-prefixed")
+          (custom "gnused-prefixed")
           (custom "inetutils-minimal")
         ];
       };
